@@ -13,5 +13,8 @@
 3. [Микросервиси, DDD и комуникација](2026-2027/rs2_nedelja3.pdf)
 4. [Дистрибуирани системи и отпорност на отказе](2026-2027/rs2_nedelja4.pdf)
 5. [Подаци, конзистентност и дистрибуиране трансакције](2026-2027/rs2_nedelja5.pdf)
+6. [Тестирање дистрибуираних система](2026-2027/rs2_nedelja6_testiranje.pdf)
+7. [Observability](2026-2027/rs2_nedelja7_observability.pdf)
+8. [CI/CD](2026-2027/rs2_nedelja8_CICD.pdf)
 
 ## [Материјали из претходних година](prethodni-materijali/)
