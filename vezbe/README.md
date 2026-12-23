@@ -55,47 +55,47 @@
         - [Белешке са часа](./beleske/02_compose_basket_api.md){:target="_blank"}
         - [Кратак туторијал за алат Docker](https://github.com/Robotmurlock/MATF-AZRS/tree/main/tema07_docker){:target="_blank"}
 
-<!-- 1. Синхрона комуникација између микросервиса и позиви удаљених процедура -->
-<!--     - Теме: -->
-<!--         - Docker Compose -->
-<!--         - PostgreSQL СУБП -->
-<!--         - gRPC -->
-<!--     - Микросервиси: -->
-<!--         - Discount -->
-<!--     - [Белешке](./beleske.pdf#page=14) -->
-<!--         - [Белешке са часа](./beleske/03_grpc_discount.md){:target="_blank"} -->
+1. Синхрона комуникација између микросервиса и позиви удаљених процедура
+    - Теме:
+        - Docker Compose
+        - PostgreSQL СУБП
+        - gRPC
+    - Микросервиси:
+        - Discount
+    - [Белешке](./beleske.pdf#page=14)
+        - [Белешке са часа](./beleske/03_grpc_discount.md){:target="_blank"}
 
-<!-- 1. Јединично тестирање микросервиса, објекти имитатори -->
-<!--     - Теме: -->
-<!--         - xUnit и NUnit радни оквири за тестирање -->
-<!--         - тестирање помоћу објеката имитатора (радни оквир Moq) -->
-<!--         - имитатори база података -->
-<!--     - Микросервиси: -->
-<!--         - Basket API тестови -->
-<!--     - [Белешке са часа](./beleske/03_grpc_discount.md){:target="_blank"} -->
-<!--     - Примери -->
-<!--         - [xUnit](https://github.com/xunit/samples.xunit) -->
-<!--         - [nUnit](https://github.com/nunit/nunit-csharp-samples) -->
-<!--         - [Moq документација](https://documentation.help/Moq/) -->
+1. Јединично тестирање микросервиса, објекти имитатори
+    - Теме:
+        - xUnit и NUnit радни оквири за тестирање
+        - тестирање помоћу објеката имитатора (радни оквир Moq)
+        - имитатори база података
+    - Микросервиси:
+        - Basket API тестови
+    - [Белешке са часа](./beleske/03_grpc_discount.md){:target="_blank"}
+    - Примери
+        - [xUnit](https://github.com/xunit/samples.xunit)
+        - [nUnit](https://github.com/nunit/nunit-csharp-samples)
+        - [Moq документација](https://documentation.help/Moq/)
 
-<!-- 1. Развој вођен доменом -->
-<!--     - Теме: -->
-<!--         - Развој вођен доменом (DDD) у микросервисима -->
-<!--         - Чиста архитектура -->
-<!--     - Микросервиси: -->
-<!--         - Ordering -->
-<!--     - [Презентација о развоју вођеним доменом](./ddd.pdf) -->
-<!--     - [Белешке](./beleske.pdf#page=23) -->
-<!--         - [Белешке са часа](./beleske/04_ordering.md){:target="_blank"} -->
+1. Развој вођен доменом
+    - Теме:
+        - Развој вођен доменом (DDD) у микросервисима
+        - Чиста архитектура
+    - Микросервиси:
+        - Ordering
+    - [Презентација о развоју вођеним доменом](./ddd.pdf)
+    - [Белешке](./beleske.pdf#page=23)
+        - [Белешке са часа](./beleske/04_ordering.md){:target="_blank"}
 
-<!-- 1. Раздвајање одговорности наредби и упита -->
-<!--     - Теме: -->
-<!--         - CQRS -->
-<!--         - MediatR -->
-<!--     - Микросервиси: -->
-<!--         - Ordering -->
-<!--     - [Белешке](./beleske.pdf#page=23) -->
-<!--         - [Белешке са часа](./beleske/04_ordering.md){:target="_blank"} -->
+1. Раздвајање одговорности наредби и упита
+    - Теме:
+        - CQRS
+        - MediatR
+    - Микросервиси:
+        - Ordering
+    - [Белешке](./beleske.pdf#page=23)
+        - [Белешке са часа](./beleske/04_ordering.md){:target="_blank"}
 
 <!-- 1. Entity Framework Core и миграције база података у микросервисима -->
 <!--     - Теме: -->
