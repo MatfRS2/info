@@ -16,5 +16,7 @@
 6. [Тестирање дистрибуираних система](2026-2027/rs2_nedelja6_testiranje.pdf)
 7. [Observability](2026-2027/rs2_nedelja7_observability.pdf)
 8. [CI/CD](2026-2027/rs2_nedelja8_CICD.pdf)
+9. [Kubernetes](2026-2027/rs2_nedelja9_Kubernetes.pdf)
+10. [Кеширање, безбедност и AI агенти](2026-2027/rs2_nedelja10.pdf)
 
 ## [Материјали из претходних година](prethodni-materijali/)
